@@ -1,0 +1,11 @@
+.DS_Store
+
+.venv311/
+.venv_fdl_test/
+
+__pycache__/
+*.pyc
+
+data/processed/X_train.npy
+data/processed/X_val.npy
+data/processed/X_test.npy

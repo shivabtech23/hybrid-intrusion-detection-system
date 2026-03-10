@@ -1,0 +1,16 @@
+{
+    "best_epoch": 16,
+    "best_threshold": 0.55,
+    "val": {
+        "accuracy": 0.9809515610249798,
+        "precision_macro": 0.9869623358763508,
+        "recall_macro": 0.9535550297648695,
+        "f1_macro": 0.9691713138265882
+    },
+    "test": {
+        "accuracy": 0.9811608421010481,
+        "precision_macro": 0.987106617964203,
+        "recall_macro": 0.954063825509862,
+        "f1_macro": 0.9695218546995508
+    }
+}
